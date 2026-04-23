@@ -1,0 +1,10 @@
+node_modules
+backups
+dist
+cs2-ds
+steamcmd
+mariadb-data
+logs
+_downloads
+_inspect_*
+.dotnet

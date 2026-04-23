@@ -1,0 +1,3 @@
+xarena.online, www.xarena.online {
+	reverse_proxy 127.0.0.1:3000
+}

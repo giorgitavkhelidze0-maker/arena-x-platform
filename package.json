@@ -1,0 +1,17 @@
+{
+  "name": "arena-x-cafe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Arena X gaming cafe site with Steam login and CS2 server creation scaffold.",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "mysql2": "^3.22.1"
+  }
+}

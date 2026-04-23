@@ -1,0 +1,1085 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>XARENA | Play CS2 Servers Instantly</title>
+    <meta
+      name="description"
+      content="XARENA is a premium CS2 platform for fast servers, private lobbies, custom modes, and Steam login in seconds."
+    />
+    <link rel="preconnect" href="https://developer.valvesoftware.com" />
+    <link rel="stylesheet" href="styles.css?v=20260420-3" />
+  </head>
+  <body class="homepage-v3">
+    <div class="app-shell">
+      <aside class="sidebar site-header" aria-label="XARENA navigation">
+        <div class="header-branding">
+          <a class="side-logo" href="#top" aria-label="XARENA home">
+            <strong>X</strong><span>ARENA</span>
+          </a>
+        </div>
+
+        <div class="player-now">
+          <span data-ka="Online" data-en="Online">Online</span><strong class="is-estimate" id="players-now-count" data-count="0">11,258</strong>
+        </div>
+
+        <nav class="side-nav">
+          <a class="is-active" href="#top"><strong>Home</strong></a>
+          <a href="#modes"><strong>Play</strong></a>
+          <a href="#live-lobbies"><strong>Matches</strong></a>
+          <a href="#premium-section"><strong>Missions</strong></a>
+          <a href="#premium-section"><strong>Premium</strong></a>
+          <a href="#blog"><strong>Leaderboard</strong></a>
+          <a href="#skins"><strong>Store</strong></a>
+          <a href="#faq"><strong>Help</strong></a>
+          <a href="#legal"><strong>Mini Apps</strong></a>
+        </nav>
+
+        <div class="sidebar-upgrade-card">
+          <strong>Premium</strong>
+          <span data-ka="All features unlocked" data-en="All features unlocked">All features unlocked</span>
+          <a class="premium-button" href="#premium-section">Upgrade</a>
+        </div>
+
+        <div class="side-footer header-actions">
+          <div class="language-toggle" aria-label="Language switcher">
+            <button class="lang-button" type="button" data-lang="ka">KA</button>
+            <button class="lang-button is-active" type="button" data-lang="en">EN</button>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-app" id="top">
+        <header class="topbar">
+          <nav class="topbar-nav">
+            <a class="is-active" href="#top">Home</a>
+            <a href="#modes">Play</a>
+            <a href="#modes">Servers</a>
+            <a href="#live-lobbies">Lobbies</a>
+            <a href="#premium-section">Premium</a>
+            <a href="#blog">Blog</a>
+            <a href="#faq">FAQ</a>
+          </nav>
+          <div class="top-actions topbar-right">
+            <span class="integration-badge" id="plugin-status-badge" data-state="syncing">Plugin syncing</span>
+            <span class="integration-badge" id="premium-status-badge" data-state="premium-required">Premium required</span>
+            <a class="profile-card topbar-profile" id="profile-card" href="/auth/steam">
+              <span class="profile-avatar" id="profile-avatar"></span>
+              <strong id="profile-name">Login with Steam</strong>
+            </a>
+          </div>
+        </header>
+
+        <section class="filter-bar" aria-label="Mode filter bar">
+          <a class="create-lobby-chip" href="#create">Create Lobby</a>
+          <button class="filter-chip is-active" type="button">DM</button>
+          <button class="filter-chip" type="button">DUELS</button>
+          <button class="filter-chip" type="button">RETAKE</button>
+          <button class="filter-chip" type="button">5X5</button>
+          <button class="filter-chip" type="button">2X2</button>
+          <button class="filter-chip" type="button">AWP</button>
+          <button class="filter-chip" type="button">BHOP</button>
+          <button class="filter-chip" type="button">SURF</button>
+          <button class="filter-chip" type="button">KZ</button>
+          <button class="filter-chip" type="button">PUBLIC</button>
+          <button class="filter-chip" type="button">EXECUTE</button>
+          <button class="filter-chip" type="button">CLUTCH</button>
+          <button class="filter-chip" type="button">PISTOL RETAKE</button>
+          <button class="filter-chip" type="button">ARENA</button>
+          <button class="filter-chip" type="button">MORE</button>
+          <label class="filter-search">
+            <input type="search" placeholder="Search modes..." />
+          </label>
+        </section>
+
+        <section class="hero-card-row" aria-label="Featured cards">
+          <article class="feature-promo-card gloves-card">
+            <span>Update</span>
+            <strong>TRY NEW GLOVES</strong>
+            <p>With skinchanger. Hundreds of skins in one click.</p>
+            <a class="premium-button" href="#premium-section">Get Premium</a>
+          </article>
+          <article class="feature-promo-card agents-card">
+            <span>Premium</span>
+            <strong>Play with any agents on the server</strong>
+            <a class="deposit-button" href="#premium-section">Buy Premium</a>
+          </article>
+          <article class="feature-mode-card matches-card">
+            <span>Create lobby</span>
+            <strong>MATCHES</strong>
+            <small>1,656 in game</small>
+          </article>
+          <article class="feature-mode-card dm-card">
+            <strong>DM</strong>
+            <small>2,124 in game</small>
+          </article>
+          <article class="feature-mode-card duels-card">
+            <strong>DUELS</strong>
+            <small>2,369 in game</small>
+          </article>
+          <article class="feature-mode-card retake-card">
+            <strong>RETAKE</strong>
+            <small>1,004 in game</small>
+          </article>
+          <article class="feature-mode-card five-card">
+            <strong>5X5</strong>
+            <small>488 in game</small>
+          </article>
+          <article class="feature-mode-card two-card">
+            <strong>2X2</strong>
+            <small>85 in game</small>
+          </article>
+        </section>
+
+        <section class="dashboard-hero" id="servers" aria-labelledby="hero-title">
+          <div class="earn-panel reveal">
+            <p class="hero-kicker" data-ka="XARENA • CS2 PLATFORM" data-en="XARENA • CS2 PLATFORM">XARENA • CS2 PLATFORM</p><h1 id="hero-title" data-ka="ითამაშე CS2 სერვერებზე მყისიერად" data-en="PLAY CS2 SERVERS INSTANTLY">PLAY CS2 SERVERS INSTANTLY</h1><p data-ka="არანაირი setup. არანაირი hassle. უბრალოდ აირჩიე სერვერი, შედი და ითამაშე." data-en="No setup. No hassle. Just join and play.">No setup. No hassle. Just join and play.</p><div class="hero-actions"><a class="start-button" href="#modes" data-ka="ითამაშე ახლა" data-en="Play Now">Play Now</a><a class="hero-secondary-button" href="#create" data-ka="შექმენი სერვერი" data-en="Create Server">Create Server</a></div><div class="hero-trust-row"><span data-ka="Fast Servers" data-en="Fast Servers">Fast Servers</span><span data-ka="Custom Modes" data-en="Custom Modes">Custom Modes</span><span data-ka="Play with Friends" data-en="Play with Friends">Play with Friends</span></div><div class="stat-row">
+              <span><b class="is-estimate" id="hero-player-count" data-count="0">Live</b><small data-ka="Players right now" data-en="Players right now">Players right now</small></span>
+              <span><b class="is-estimate" id="hero-server-count" data-count="0">Open</b><small data-ka="Live servers" data-en="Live servers">Live servers</small></span>
+              <span><b data-count="10">0</b><small data-ka="Cafe PCs" data-en="Cafe PCs">Cafe PCs</small></span>
+            </div>
+          </div>
+
+          <div class="challenge-banner reveal" id="pricing">
+            <div>
+              <p class="hero-kicker" data-ka="PREMIUM PASS" data-en="PREMIUM PASS">PREMIUM PASS</p><h2 data-ka="20 ლარი / თვე — სრული Skinchanger და private match კონტროლი" data-en="20 GEL / month — full Skinchanger and private match control">20 GEL / month — full Skinchanger and private match control</h2><p data-ka="Free გაძლევს server creation-ს. Premium ხსნის დანებს, ხელთათმანებს, აგენტებს, music kit-ებს და უფრო მოქნილ მატჩის სეთინგებს." data-en="Free gives you server creation. Premium unlocks knives, gloves, agents, music kits, and more flexible match settings.">Free gives you server creation. Premium unlocks knives, gloves, agents, music kits, and more flexible match settings.</p><div class="premium-points"><span data-ka="7-დღიანი trial" data-en="7-day trial">7-day trial</span><span data-ka="სქინჩეინჯერი" data-en="Skinchanger">Skinchanger</span><span data-ka="advanced settings" data-en="Advanced settings">Advanced settings</span></div><a class="start-button" href="#premium-section" data-ka="აიღე Premium" data-en="Get Premium">Get Premium</a></div>
+            <span class="knife" aria-hidden="true"></span>
+          </div>
+        </section>
+
+        <section class="stats-bar reveal" aria-label="Platform stats">
+          <article class="stats-pill">
+            <span class="stats-icon">◎</span>
+            <div><strong id="stats-online">1,248</strong><small data-ka="Players Online" data-en="Players Online">Players Online</small></div>
+          </article>
+          <article class="stats-pill">
+            <span class="stats-icon">▣</span>
+            <div><strong id="stats-servers">128</strong><small data-ka="Active Servers" data-en="Active Servers">Active Servers</small></div>
+          </article>
+          <article class="stats-pill">
+            <span class="stats-icon">◌</span>
+            <div><strong>7</strong><small data-ka="Regions" data-en="Regions">Regions</small></div>
+          </article>
+          <article class="stats-pill">
+            <span class="stats-icon">◔</span>
+            <div><strong>99.9%</strong><small data-ka="Uptime" data-en="Uptime">Uptime</small></div>
+          </article>
+        </section>
+
+        <section class="engagement-strip reveal" aria-label="Arena X engagement">
+          <article>
+            <strong data-ka="კვირის ladder" data-en="Weekly ladder">Weekly ladder</strong>
+            <p data-ka="ყველაზე აქტიური ლობების ლიდერბორდი კაფეში." data-en="Leaderboard for the most active cafe lobbies.">Leaderboard for the most active cafe lobbies.</p>
+          </article>
+          <article>
+            <strong data-ka="ლობის streak" data-en="Lobby streak">Lobby streak</strong>
+            <p data-ka="ზედიზედ მატჩები გაზრდის შენს Arena X სტატუსს." data-en="Back-to-back matches build your Arena X streak.">Back-to-back matches build your Arena X streak.</p>
+          </article>
+          <article>
+            <strong data-ka="premium unlocks" data-en="Premium unlocks">Premium unlocks</strong>
+            <p data-ka="აგენტები, დანები, ხელთათმანები და სწრაფი setup." data-en="Agents, knives, gloves, and faster setup.">Agents, knives, gloves, and faster setup.</p>
+          </article>
+        </section>
+
+        <section class="mode-grid mode-showcase" id="modes" aria-label="CS2 game modes">
+          <div class="section-head">
+            <div>
+              <p data-ka="Game Modes" data-en="Game Modes">Game Modes</p>
+              <h2 data-ka="ყველაზე პოპულარული mode-ები ერთ grid-ში." data-en="The most popular modes in one grid.">The most popular modes in one grid.</h2>
+            </div>
+            <a class="section-link" href="#create" data-ka="ყველა რეჟიმი" data-en="View all modes">View all modes</a>
+          </div>
+          <div class="mode-showcase-grid">
+            <button class="mode-card reveal" type="button" data-mode="Surf" style="--img: url('https://developer.valvesoftware.com/wiki/Special:Redirect/file/Counter-Strike_2_-_de_anubis.png')"><span>SURF</span><b>565 in game</b></button>
+            <button class="mode-card reveal" type="button" data-mode="KZ" style="--img: url('https://developer.valvesoftware.com/wiki/Special:Redirect/file/Counter-Strike_2_-_de_nuke.png')"><span>KZ</span><b>941 in game</b></button>
+            <button class="mode-card reveal" type="button" data-mode="5v5" style="--img: url('https://developer.valvesoftware.com/wiki/Special:Redirect/file/Counter-Strike_2_-_de_mirage.png')"><span>PUBLIC</span><b>97 in game</b></button>
+            <button class="mode-card reveal" type="button" data-mode="AWP" style="--img: url('https://developer.valvesoftware.com/wiki/Special:Redirect/file/Counter-Strike_2_-_de_inferno.png')"><span>AWP</span><b>143 in game</b></button>
+            <button class="mode-card reveal" type="button" data-mode="2v2" style="--img: url('https://developer.valvesoftware.com/wiki/Special:Redirect/file/Counter-Strike_2_-_de_overpass.png')"><span>DUELS 2X2</span><b>161 in game</b></button>
+            <button class="mode-card reveal" type="button" data-mode="Execute" style="--img: url('https://developer.valvesoftware.com/wiki/Special:Redirect/file/Counter-Strike_2_-_de_vertigo.png')"><span>EXECUTE</span><b>102 in game</b></button>
+            <button class="mode-card reveal" type="button" data-mode="1v1" style="--img: url('https://developer.valvesoftware.com/wiki/Special:Redirect/file/Counter-Strike_2_-_de_dust2.png')"><span>CLUTCH</span><b>77 in game</b></button>
+            <button class="mode-card reveal" type="button" data-mode="Pistol Retake" style="--img: url('https://developer.valvesoftware.com/wiki/Special:Redirect/file/Counter-Strike_2_-_de_inferno.png')"><span>PISTOL RETAKE</span><b>18 in game</b></button>
+            <button class="mode-card reveal" type="button" data-mode="Arena FFA" style="--img: url('https://developer.valvesoftware.com/wiki/Special:Redirect/file/Counter-Strike_2_-_de_ancient.png')"><span>ARENA</span><b>37 in game</b></button>
+            <button class="mode-card reveal" type="button" data-mode="5v5" style="--img: url('https://developer.valvesoftware.com/wiki/Special:Redirect/file/Counter-Strike_2_-_de_train.png')"><span>MULTICFG</span><b>7 in game</b></button>
+            <button class="mode-card reveal" type="button" data-mode="Pistol DM" style="--img: url('https://developer.valvesoftware.com/wiki/Special:Redirect/file/Counter-Strike_2_-_de_mirage.png')"><span>PISTOLDM</span><b>549 in game</b></button>
+            <button class="mode-card reveal" type="button" data-mode="Deathmatch" style="--img: url('https://developer.valvesoftware.com/wiki/Special:Redirect/file/Counter-Strike_2_-_de_dust2.png')"><span>HSDM</span><b>231 in game</b></button>
+          </div>
+        </section>
+
+        <section class="bottom-stats-strip reveal" aria-label="Bottom stats strip">
+          <article><strong>11K+</strong><span>Players Online</span></article>
+          <article><strong>1,250+</strong><span>Active Servers</span></article>
+          <article><strong>18</strong><span>Game Modes</span></article>
+          <article><strong>7</strong><span>Regions</span></article>
+          <article><strong>99.9%</strong><span>Uptime</span></article>
+        </section>
+
+        <section class="live-room-board reveal" id="live-lobbies" aria-label="Live Arena X lobbies">
+          <div class="live-board-head">
+            <div>
+              <p data-ka="Live lobbies" data-en="Live lobbies">Live lobbies</p>
+              <h2 data-ka="Open rooms, maps, players, and connect commands." data-en="Open rooms, maps, players, and connect commands.">Open rooms, maps, players, and connect commands.</h2>
+            </div>
+            <div class="room-filters" aria-label="Lobby filters">
+              <button class="is-active" type="button" data-room-filter="all">All</button>
+              <button type="button" data-room-filter="5v5">5v5</button>
+              <button type="button" data-room-filter="Retake">Retake</button>
+              <button type="button" data-room-filter="Deathmatch">DM</button>
+              <button type="button" data-room-filter="Duels">Duels</button>
+              <button type="button" data-room-filter="AWP">AWP</button>
+              <button type="button" data-room-filter="Pistol DM">Pistol</button>
+            </div>
+          </div>
+          <div class="server-browser-filters">
+            <label>Category<select id="server-category-filter"><option value="all">All servers</option><option value="public">Public</option><option value="friends">Friends</option><option value="closed">Closed</option></select></label>
+            <label>Location<select id="server-location-filter"><option value="all">All regions</option><option value="Tbilisi">Georgia / Tbilisi</option><option value="Europe">Europe</option><option value="Turkey">Turkey</option><option value="Germany">Germany</option><option value="Poland">Poland</option><option value="Cafe LAN">Cafe LAN</option></select></label>
+            <label>Map<select id="server-map-filter"><option value="all">All maps</option><option>Mirage</option><option>Dust II</option><option>Inferno</option><option>Nuke</option><option>Ancient</option><option>Anubis</option><option>Vertigo</option></select></label>
+            <label class="checkbox-filter"><input id="server-hide-full-filter" type="checkbox" checked /> Hide full</label>
+            <label>Search<input id="server-search-filter" type="search" placeholder="#ID, map, mode" /></label>
+          </div>
+          <div class="live-room-layout">
+            <div class="live-server-list" id="live-server-list">
+              <div class="live-server-empty">No active lobbies yet. Create one and it appears here.</div>
+            </div>
+            <aside class="live-lobbies-aside">
+              <div class="live-aside-card">
+                <strong data-ka="No active lobbies yet" data-en="No active lobbies yet">No active lobbies yet</strong>
+                <p data-ka="იყავი პირველი, ვინც შექმნის private room-ს და გაუზიარებს IP-ს მეგობრებს." data-en="Be the first to create a private room and share the IP with friends.">Be the first to create a private room and share the IP with friends.</p>
+                <a class="start-button" href="#create" data-ka="Create Lobby" data-en="Create Lobby">Create Lobby</a>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="create-dock" id="create">
+          <div class="create-copy">
+            <p data-ka="Create server" data-en="Create server">Create server</p><strong data-ka="Choose mode and map. Then copy the connect command." data-en="Choose mode and map. Then copy the connect command.">Choose mode and map. Then copy the connect command.</strong></div>
+          <div class="create-builder" aria-label="Create lobby steps">
+            <div class="create-step">
+              <div class="create-step-head">
+                <span>1</span>
+                <div>
+                  <strong>Choose mode</strong>
+                  <p>Pick the lobby type first. Locked modes require Premium or trial.</p>
+                </div>
+              </div>
+              <div class="create-mode-grid" id="create-mode-grid"></div>
+            </div>
+            <div class="create-step">
+              <div class="create-step-head">
+                <span>2</span>
+                <div>
+                  <strong>Choose map</strong>
+                  <p>Only maps supported by the selected mode are available.</p>
+                </div>
+              </div>
+              <div class="create-map-grid" id="create-map-grid"></div>
+            </div>
+          </div>
+          <div class="create-controls">
+            <select id="mode-select" aria-label="Mode">
+              <option>5v5</option>
+              <option>Retake</option>
+              <option>Deathmatch</option>
+              <option>Duels</option>
+              <option>AWP</option>
+              <option>Pistol DM</option>
+              <option>Pistol Retake</option>
+              <option>Only HS</option>
+              <option>Prefire</option>
+              <option>Pracc</option>
+              <option>2x2</option>
+              <option>Execute</option>
+              <option>Aim</option>
+              <option>Pistol</option>
+              <option>Surf</option>
+              <option>Bhop</option>
+              <option>KZ</option>
+              <option>1v1</option>
+              <option>Arena FFA</option>
+            </select>
+            <select id="map-select" aria-label="Map">
+              <option>Mirage</option>
+              <option>Dust II</option>
+              <option>Inferno</option>
+              <option>Nuke</option>
+              <option>Ancient</option>
+              <option>Anubis</option>
+              <option>Vertigo</option>
+            </select>
+            <button class="create-button" id="create-server-button" type="button" data-ka="Create" data-en="Create">Create</button></div>
+          <p class="create-validation" id="create-validation" aria-live="polite"></p>
+          <div class="create-summary" id="create-summary" aria-live="polite">
+            <strong>5v5 on Mirage</strong>
+            <span>10 players · Georgia / Tbilisi · Free mode</span>
+          </div>
+          <aside class="match-settings-panel create-settings-panel" id="create-settings-panel">
+            <div class="settings-tabs">
+              <button class="is-active" type="button">Match Settings</button>
+              <button type="button">Lobby Chat</button>
+            </div>
+            <div class="settings-list">
+              <label class="settings-row"><span>Mode</span><select id="create-setting-mode"><option value="competitive">competitive</option><option value="retake">retake</option><option value="deathmatch">deathmatch</option><option value="duels">duels</option><option value="awp">awp</option><option value="pistol dm">pistol dm</option><option value="pistol retake">pistol retake</option><option value="only hs">only hs</option><option value="prefire">prefire</option><option value="pracc">pracc</option><option value="2x2">2x2</option><option value="execute">execute</option><option value="aim">aim</option><option value="pistol">pistol</option><option value="surf">surf</option><option value="bhop">bhop</option><option value="kz">kz</option><option value="1v1">1v1</option><option value="arena ffa">arena ffa</option></select></label>
+              <label class="settings-row"><span>Lobby</span><select id="create-setting-lobby"><option value="closed">closed</option><option value="friends">friends</option><option value="public">public</option></select></label>
+              <label class="settings-row"><span>Map selection</span><select id="create-setting-map-selection"><option value="Selected">Selected</option><option value="Vote">Vote</option><option value="Random">Random</option></select></label>
+              <label class="settings-row"><span>Map</span><select id="create-setting-map"><option value="Mirage">de_mirage</option><option value="Dust II">de_dust2</option><option value="Inferno">de_inferno</option><option value="Nuke">de_nuke</option><option value="Ancient">de_ancient</option><option value="Anubis">de_anubis</option><option value="Vertigo">de_vertigo</option></select></label>
+              <label class="settings-row"><span>Region</span><select id="create-setting-region"><option value="GE Tbilisi - 8 ms">Georgia / Tbilisi - 8 ms</option><option value="Europe - 38 ms">Europe - 38 ms</option><option value="Turkey - 24 ms">Turkey - 24 ms</option><option value="Germany - 52 ms">Germany - 52 ms</option><option value="Poland - 48 ms">Poland - 48 ms</option><option value="Cafe LAN - 1 ms">Cafe LAN - 1 ms</option></select></label>
+              <div class="settings-row"><span>Free team selection</span><button class="setting-toggle is-on" type="button" data-setting-toggle="freeTeamSelection" aria-pressed="true">OK</button></div>
+              <div class="settings-row"><span>Bots</span><button class="setting-toggle" type="button" data-setting-toggle="bots" aria-pressed="false">NO</button></div>
+              <label class="settings-row"><span>Team selection</span><select id="create-setting-team-selection"><option value="Knife round">Knife round</option><option value="Free pick">Free pick</option><option value="Auto balance">Auto balance</option></select></label>
+              <label class="settings-row"><span>Voice chat</span><select id="create-setting-voice"><option value="Allies hear allies">Allies hear allies</option><option value="All talk">All talk</option><option value="Muted">Muted</option></select></label>
+              <div class="settings-row"><span>Ready Check</span><button class="setting-toggle is-on" type="button" data-setting-toggle="readyCheck" aria-pressed="true">OK</button></div>
+              <div class="settings-row"><span>Additional settings</span><button class="setting-toggle" type="button" data-setting-toggle="additionalSettings" aria-pressed="false">NO</button></div>
+              <div class="settings-row"><span>Fun settings &#9734;</span><button class="setting-toggle" type="button" data-setting-toggle="funSettings" aria-pressed="false">NO</button></div>
+            </div>
+            <button class="save-preset-button" type="button">Save preset</button>
+          </aside>
+          <p class="server-status" id="server-status" data-ka="Server creation unlocks after Steam login." data-en="Server creation unlocks after Steam login.">Server creation unlocks after Steam login.</p><div class="connect-output" id="connect-output" hidden>
+            <div>
+              <span data-ka="Server address" data-en="Server address">Server address</span><code id="connect-command">connect 192.168.1.2:27015</code>
+            </div>
+            <button class="copy-button" id="copy-connect-button" type="button" data-ka="Copy" data-en="Copy">Copy</button></div>
+          <div class="lobby-output" id="lobby-output" hidden>
+            <div class="lobby-details">
+              <span data-ka="Steam invite" data-en="Steam invite">Steam invite</span><p id="invite-text">Join my Arena X CS2 lobby</p>
+            </div>
+            <div class="lobby-actions">
+              <button class="copy-button" id="copy-invite-button" type="button" data-ka="Copy invite" data-en="Copy invite">Copy invite</button><a class="steam-connect-button" id="steam-connect-button" href="#" data-ka="Open Steam" data-en="Open Steam">Open Steam</a></div>
+          </div>
+          <div class="site-lobby xplay-lobby" id="site-lobby" hidden>
+            <div class="lobby-room-top">
+              <a class="back-lobby" href="#servers" data-ka="&lsaquo; Back to lobby list" data-en="&lsaquo; Back to lobby list">&lsaquo; Back to lobby list</a><div class="lobby-room-actions">
+                <button class="copy-button" id="copy-lobby-link-button" type="button" data-ka="+ Invite player" data-en="+ Invite player">+ Invite player</button><button class="delete-lobby-button" id="delete-lobby-button" type="button" data-ka="x Delete lobby" data-en="x Delete lobby">x Delete lobby</button></div>
+            </div>
+
+            <div class="lobby-room-grid">
+              <div class="team-column">
+                <div class="team-head">
+                  <h3>Team 1</h3>
+                  <span id="team1-count">0 / 5</span>
+                </div>
+                <div class="team-slots" id="team1-slots"></div>
+                <button class="join-team-button" type="button" data-team="team1">+ Join the team</button>
+              </div>
+
+              <div class="lobby-center">
+                <div class="lobby-map-card" id="lobby-map-card">
+                  <span id="lobby-map-name">Mirage</span>
+                  <strong id="lobby-id-label">Lobby ID #000000</strong>
+                </div>
+                <div class="versus-mark">- : -</div>
+                <div class="lobby-meta">
+                  <span><small>Game Mode</small><b id="lobby-mode-label">Competitive</b></span>
+                  <span><small>Location</small><b>GE Tbilisi</b></span>
+                </div>
+                <div class="waiting-box" id="lobby-waiting">Waiting for players 0/10</div>
+              </div>
+
+              <div class="team-column">
+                <div class="team-head">
+                  <h3>Team 2</h3>
+                  <span id="team2-count">0 / 5</span>
+                </div>
+                <div class="team-slots" id="team2-slots"></div>
+                <button class="join-team-button" type="button" data-team="team2">+ Join the team</button>
+              </div>
+            </div>
+
+            <div class="spectator-row">
+              <h3>Spectators</h3>
+              <div class="spectator-list" id="spectator-list"></div>
+            </div>
+
+            <aside class="match-settings-panel" id="match-settings-panel">
+              <div class="settings-tabs">
+                <button class="is-active" type="button">Match Settings</button>
+                <button type="button">Lobby Chat</button>
+              </div>
+              <div class="settings-list">
+                <div class="settings-row"><span>Mode</span><strong id="setting-mode">competitive</strong></div>
+                <div class="settings-row"><span>Lobby</span><strong id="setting-lobby">closed</strong></div>
+                <div class="settings-row"><span>Map selection</span><strong id="setting-map-selection">Selected</strong></div>
+                <div class="settings-row"><span>Map</span><strong id="setting-map">de_mirage</strong></div>
+                <div class="settings-row"><span>Region</span><strong id="setting-region">GE Tbilisi &middot; 8 ms</strong></div>
+                <div class="settings-row"><span>Free team selection</span><em id="setting-free-team">&#10003;</em></div>
+                <div class="settings-row"><span>Bots</span><em class="is-off" id="setting-bots">x</em></div>
+                <div class="settings-row"><span>Team selection</span><strong id="setting-team-selection">Knife round</strong></div>
+                <div class="settings-row"><span>Voice chat</span><strong id="setting-voice">Allies hear allies</strong></div>
+                <div class="settings-row"><span>Ready Check</span><em id="setting-ready">&#10003;</em></div>
+                <div class="settings-row"><span>Additional settings</span><em class="is-off" id="setting-additional">x</em></div>
+                <div class="settings-row"><span>Fun settings &#9734;</span><em class="is-off" id="setting-fun">x</em></div>
+              </div>
+              <button class="save-preset-button" type="button">Save preset</button>
+            </aside>
+
+          </div>
+        </section>
+
+        <section class="premium-showcase reveal" id="premium-section">
+          <div class="premium-showcase-card">
+            <div class="premium-content">
+              <p class="hero-kicker">XARENA PREMIUM</p>
+              <h2>UNLOCK FULL SKINCHANGER</h2>
+              <p>Stand out in every match with full control over your look.</p>
+              <div class="premium-feature-stack">
+                <article><strong>Access ALL skins instantly</strong><span>Use any skin you want, anytime.</span></article>
+                <article><strong>Adjust skin quality in real-time</strong><span>Change wear and quality on the fly.</span></article>
+                <article><strong>Unlock StatTrak for all weapons</strong><span>Show off your stats with every kill.</span></article>
+                <article><strong>Customize stickers &amp; keychains</strong><span>Create your unique style.</span></article>
+                <article><strong>Play with ANY agent</strong><span>Choose your favorite agent, always.</span></article>
+              </div>
+              <div class="premium-price-line">
+                <strong>20 GEL <small>/ month</small></strong>
+                <span>Cancel anytime • Instant activation</span>
+              </div>
+              <a class="premium-button premium-main-cta" href="#pricing" data-ka="აიღე Premium" data-en="Upgrade to Premium">UPGRADE TO PREMIUM</a>
+              <div class="premium-trust-line">
+                <span>Used by 10,000+ players</span>
+                <span>100% safe &amp; secure</span>
+              </div>
+            </div>
+            <div class="premium-visual premium-visual-art">
+              <div class="premium-weapon premium-knife"></div>
+              <div class="premium-weapon premium-rifle"></div>
+              <div class="premium-weapon premium-pistol"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="features-showcase reveal" aria-label="Platform features">
+          <div class="section-head">
+            <div>
+              <p data-ka="Why XARENA" data-en="Why XARENA">Why XARENA</p>
+              <h2 data-ka="სწრაფი, სუფთა და competitive CS2 გამოცდილება." data-en="Fast, clean, competitive CS2 experience.">Fast, clean, competitive CS2 experience.</h2>
+            </div>
+          </div>
+          <div class="features-showcase-grid">
+            <article><strong>Instant Play</strong><p>Join servers instantly without waiting.</p></article>
+            <article><strong>Low Ping</strong><p>Georgia / Tbilisi and nearby regions.</p></article>
+            <article><strong>Anti-Cheat</strong><p>Fair play with stable server rules.</p></article>
+            <article><strong>24/7 Servers</strong><p>Available day and night for your lobby.</p></article>
+            <article><strong>Active Community</strong><p>Play with friends or open the room publicly.</p></article>
+            <article><strong>Customization</strong><p>Knives, agents, gloves, and music kits.</p></article>
+          </div>
+        </section>
+
+        <section class="how-it-works reveal" aria-label="How it works">
+          <div class="section-head">
+            <div>
+              <p data-ka="How It Works" data-en="How It Works">How It Works</p>
+              <h2 data-ka="სამი სწრაფი ნაბიჯი და მატჩი მზადაა." data-en="Three quick steps and your match is ready.">Three quick steps and your match is ready.</h2>
+            </div>
+          </div>
+          <div class="how-it-works-grid">
+            <article>
+              <span>1</span>
+              <strong data-ka="შედი Steam-ით" data-en="Login with Steam">Login with Steam</strong>
+              <p data-ka="უსაფრთხო ავტორიზაცია ერთ კლიკში." data-en="Secure sign-in in one click.">Secure sign-in in one click.</p>
+            </article>
+            <article>
+              <span>2</span>
+              <strong data-ka="აირჩიე რეჟიმი" data-en="Choose mode">Choose mode</strong>
+              <p data-ka="აირჩიე სერვერი, რუკა და სეთინგები." data-en="Pick your server, map, and settings.">Pick your server, map, and settings.</p>
+            </article>
+            <article>
+              <span>3</span>
+              <strong data-ka="შედი და ითამაშე" data-en="Join & Play">Join & Play</strong>
+              <p data-ka="დააკოპირე IP ან გაუგზავნე invite მეგობრებს." data-en="Copy the IP or send an invite to friends.">Copy the IP or send an invite to friends.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-sections reveal" id="blog">
+          <div class="section-head">
+            <div>
+              <p data-ka="Blog" data-en="Blog">Blog</p>
+              <h2 data-ka="სწრაფი გზამკვლევები, mode breakdown-ები და cafe updates." data-en="Quick guides, mode breakdowns, and cafe updates.">Quick guides, mode breakdowns, and cafe updates.</h2>
+            </div>
+          </div>
+          <div class="content-grid">
+            <article class="content-card">
+              <span>Guide</span>
+              <strong data-ka="როგორ შექმნა private CS2 lobby წამებში" data-en="How to create a private CS2 lobby in seconds">How to create a private CS2 lobby in seconds</strong>
+              <p data-ka="შედიხარ Steam-ით, ირჩევ mode-ს, აკოპირებ IP-ს და იწყებ თამაშს." data-en="Sign in with Steam, choose a mode, copy the IP, and start playing.">Sign in with Steam, choose a mode, copy the IP, and start playing.</p>
+            </article>
+            <article class="content-card">
+              <span>Update</span>
+              <strong data-ka="Premium skinchanger-ის სრული შესაძლებლობები" data-en="Everything unlocked with Premium skinchanger">Everything unlocked with Premium skinchanger</strong>
+              <p data-ka="დანები, ხელთათმანები, აგენტები და music kits ერთ loadout-ში." data-en="Knives, gloves, agents, and music kits in one loadout.">Knives, gloves, agents, and music kits in one loadout.</p>
+            </article>
+            <article class="content-card">
+              <span>Cafe</span>
+              <strong data-ka="10 PC lobby nights და Tbilisi region latency" data-en="10 PC lobby nights and Tbilisi region latency">10 PC lobby nights and Tbilisi region latency</strong>
+              <p data-ka="შექმენი full team ოთახი და ითამაშე LAN-ready გარემოში." data-en="Create a full team room and play in a LAN-ready setup.">Create a full team room and play in a LAN-ready setup.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-sections reveal" id="faq">
+          <div class="section-head">
+            <div>
+              <p data-ka="FAQ" data-en="FAQ">FAQ</p>
+              <h2 data-ka="ყველაზე ხშირი კითხვები XARENA-ს შესახებ." data-en="The most common questions about XARENA.">The most common questions about XARENA.</h2>
+            </div>
+          </div>
+          <div class="faq-list">
+            <article class="faq-item">
+              <strong data-ka="აუცილებელია Steam login?" data-en="Do I need Steam login?">Do I need Steam login?</strong>
+              <p data-ka="დიახ. Steam login საჭიროა ლობის შესაქმნელად, invite-ებისთვის და loadout sync-ისთვის." data-en="Yes. Steam login is required for creating lobbies, invites, and loadout sync.">Yes. Steam login is required for creating lobbies, invites, and loadout sync.</p>
+            </article>
+            <article class="faq-item">
+              <strong data-ka="Free ვერსიით რას მივიღებ?" data-en="What do I get on the free plan?">What do I get on the free plan?</strong>
+              <p data-ka="უფასოდ შეგიძლია შექმნა სერვერი, აირჩიო რეჟიმი, დააკოპირო IP და ითამაშო მეგობრებთან." data-en="Free lets you create servers, choose modes, copy the IP, and play with friends.">Free lets you create servers, choose modes, copy the IP, and play with friends.</p>
+            </article>
+            <article class="faq-item">
+              <strong data-ka="რას ხსნის Premium?" data-en="What does Premium unlock?">What does Premium unlock?</strong>
+              <p data-ka="Skinchanger, private matches, agents, knives, gloves, music kits და advanced settings." data-en="Skinchanger, private matches, agents, knives, gloves, music kits, and advanced settings.">Skinchanger, private matches, agents, knives, gloves, music kits, and advanced settings.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-sections reveal" id="legal">
+          <div class="section-head">
+            <div>
+              <p data-ka="Legal" data-en="Legal">Legal</p>
+              <h2 data-ka="მოკლე წესები და პასუხისმგებლობები." data-en="Simple rules and responsibilities.">Simple rules and responsibilities.</h2>
+            </div>
+          </div>
+          <div class="content-grid">
+            <article class="content-card">
+              <span>Terms</span>
+              <strong data-ka="სერვერის გამოყენების წესები" data-en="Server usage rules">Server usage rules</strong>
+              <p data-ka="cheat, abuse და lobby misuse აკრძალულია. დარღვევა იწვევს შეზღუდვას." data-en="Cheat, abuse, and lobby misuse are not allowed. Violations can lead to restrictions.">Cheat, abuse, and lobby misuse are not allowed. Violations can lead to restrictions.</p>
+            </article>
+            <article class="content-card">
+              <span>Privacy</span>
+              <strong data-ka="Steam პროფილის მონაცემები" data-en="Steam profile data">Steam profile data</strong>
+              <p data-ka="ინახება მხოლოდ ის ინფორმაცია, რაც საჭიროა ავტორიზაციისთვის, avatar-ისთვის და lobby mapping-ისთვის." data-en="We store only the information needed for auth, avatar display, and lobby mapping.">We store only the information needed for auth, avatar display, and lobby mapping.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="skinchanger-page" id="skins">
+          <div class="skin-profile-head">
+            <span class="skin-profile-avatar" id="skin-profile-avatar"></span>
+            <div>
+              <h2 id="skin-profile-name">Say My Name</h2>
+              <p>Choose skins for your Arena X server profile.</p>
+            </div>
+            <div class="skin-coins">
+              <span>Coins received</span>
+              <strong>540</strong>
+            </div>
+          </div>
+
+          <nav class="skin-tabs" aria-label="Profile tabs">
+            <a href="#skins">Profile</a>
+            <a href="#skins">Inventory</a>
+            <a class="is-active" href="#skins">Skinchanger</a>
+            <a href="#skins">Friends</a>
+            <a href="#skins">Referrals</a>
+            <a href="#skins">Settings</a>
+          </nav>
+
+          <div class="skin-layout">
+            <aside class="skin-sidebar">
+              <button class="is-active" type="button" data-skin-section="skins">
+                <strong>Skins</strong>
+                <span>Select skin for weapon</span>
+              </button>
+              <button type="button" data-skin-section="agents">
+                <strong>Agents</strong>
+                <span>Select skin for agent</span>
+              </button>
+              <button type="button" data-skin-section="music">
+                <strong>Music kit</strong>
+                <span>Select round end music</span>
+              </button>
+              <div class="weapon-filter" aria-label="Skin filters">
+                <button class="is-active" type="button" data-filter="all">All</button>
+                <button type="button">Knife</button>
+                <button type="button">Gloves</button>
+                <button type="button">AK</button>
+                <button type="button">M4</button>
+                <button type="button">AWP</button>
+                <button type="button">Pistol</button>
+                <button type="button">Agents</button>
+                <button type="button">Music</button>
+              </div>
+            </aside>
+
+            <div class="skin-main">
+              <div class="skin-section-head">
+                <div>
+                  <p data-ka="Skinchanger" data-en="Skinchanger">Skinchanger</p>
+                  <h3 data-ka="აირჩიე სკინები, დანები, აგენტები და მუსიკა ერთ სრულ loadout-ში." data-en="Pick skins, knives, agents, and music in one full loadout.">Pick skins, knives, agents, and music in one full loadout.</h3>
+                </div>
+                <span data-ka="Premium sync" data-en="Premium sync">Premium sync</span>
+              </div>
+
+              <div class="skin-toolbar">
+                <input type="search" placeholder="Search by name" />
+              </div>
+
+              <div class="skin-plus-banner">
+                <strong>Skinchanger</strong>
+                <span>Full functionality while Premium is active</span>
+                <em>Until the end: 2d 01h 48m</em>
+              </div>
+
+              <div class="skin-card-grid">
+                <button class="skin-card" type="button" data-weapon="Knife" data-skin="Marble Fade" data-classname="weapon_knife_butterfly" data-paint-kit="413" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_knife_butterfly-413.png">
+                  <span class="skin-art knife-art"></span>
+                  <small>Butterfly Knife</small>
+                  <strong>Marble Fade</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="Knife" data-skin="Fade" data-classname="weapon_knife_karambit" data-paint-kit="38" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_knife_karambit-38.png">
+                  <span class="skin-art knife-art fade-art"></span>
+                  <small>Karambit</small>
+                  <strong>Fade</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="Knife" data-skin="Doppler" data-classname="weapon_knife_m9_bayonet" data-paint-kit="417" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_knife_m9_bayonet-417.png">
+                  <span class="skin-art knife-art doppler-art"></span>
+                  <small>M9 Bayonet</small>
+                  <strong>Doppler</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="Knife" data-skin="Tiger Tooth" data-classname="weapon_knife_tactical" data-paint-kit="409" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_knife_tactical-409.png">
+                  <span class="skin-art knife-art fade-art"></span>
+                  <small>Huntsman Knife</small>
+                  <strong>Tiger Tooth</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="Knife" data-skin="Crimson Web" data-classname="weapon_knife_push" data-paint-kit="12" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_knife_push-12.png">
+                  <span class="skin-art knife-art"></span>
+                  <small>Shadow Daggers</small>
+                  <strong>Crimson Web</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="Knife" data-skin="Lore" data-classname="weapon_bayonet" data-paint-kit="558" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_bayonet-558.png">
+                  <span class="skin-art knife-art"></span>
+                  <small>Bayonet</small>
+                  <strong>Lore</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="Knife" data-skin="Slaughter" data-classname="weapon_knife_flip" data-paint-kit="59" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_knife_flip-59.png">
+                  <span class="skin-art knife-art"></span>
+                  <small>Flip Knife</small>
+                  <strong>Slaughter</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="Knife" data-skin="Gut Marble Fade" data-classname="weapon_knife_gut" data-paint-kit="413" data-image="https://community.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1c-uaRaalSLfGBDGuV_uh3tORWQyC0nQlp4TzTnNz_cHifawAiW8QjTe8Lu0K9w9HjY77m4lTXjI1FyCz9hnxBvDErvbgdMZDtHA/360fx240f">
+                  <span class="skin-art knife-art"></span>
+                  <small>Gut Knife</small>
+                  <strong>Marble Fade</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="Knife" data-skin="Falchion Slaughter" data-classname="weapon_knife_falchion" data-paint-kit="59" data-image="https://community.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1d7v6tYK1iLs-SA1iKxOxksd5lRi67gVMhsWvXnIurc36UP1RzWJB4QbYCsBC-xoC0N-3gtVHY2N8XmCT_2isb8G81tLxG9DyC/360fx240f">
+                  <span class="skin-art knife-art"></span>
+                  <small>Falchion Knife</small>
+                  <strong>Slaughter</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="Knife" data-skin="Bowie Lore" data-classname="weapon_knife_survival_bowie" data-paint-kit="558" data-image="https://community.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1I-uC4YbJsLM-RAXCZxNF1pd5rQD66kCIrvC-ApYPwJiPTcAJyAsZ3FrINuhK-l9O2Yei35wTago9NyCj4iHtP5n5itbsGA6FwqaTJz1aWiYxmw3g/360fx240f">
+                  <span class="skin-art knife-art"></span>
+                  <small>Bowie Knife</small>
+                  <strong>Lore</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="Knife" data-skin="Paracord Fade" data-classname="weapon_knife_cord" data-paint-kit="38" data-image="https://community.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Y4OCqV6VsH_aSCmKvzedxuPUnHSixkUl-4mqEnNj8IH3BOgUjX5RzFOMDthewlN3iYu-27gHcio1DmTK-0H2HlTMq_Q/360fx240f">
+                  <span class="skin-art knife-art fade-art"></span>
+                  <small>Paracord Knife</small>
+                  <strong>Fade</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="Knife" data-skin="Survival Case Hardened" data-classname="weapon_knife_canis" data-paint-kit="44" data-image="https://community.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Y7vyne5tsMc-cB2uVxdF6ueZhW2fmx0gi4jzQm9qhdSqSPVRzDJR2FOEKsha4xtbgPuy04QON3YJEyyr_kGoXuQK6HIuK/360fx240f">
+                  <span class="skin-art knife-art vulcan-art"></span>
+                  <small>Survival Knife</small>
+                  <strong>Case Hardened</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="Knife" data-skin="Ursus Tiger Tooth" data-classname="weapon_knife_ursus" data-paint-kit="409" data-image="https://community.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1O_eG7e5tsLs-HB2CV09F5ouBnSCyMmRQguynLnNypeXqeZ1coC5tyE-9fuxbpw4e1Yuvj5Qza344TzyuqjyoY6n1v4fFCD_RAjV1-VA/360fx240f">
+                  <span class="skin-art knife-art blaze-art"></span>
+                  <small>Ursus Knife</small>
+                  <strong>Tiger Tooth</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="Knife" data-skin="Stiletto Doppler" data-classname="weapon_knife_stiletto" data-paint-kit="417" data-image="https://community.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1I-_uibbB5L8-SA1iUzv5mvOR7cDm7lA4i4AKJk4jxNWXBPQ8lCcR2E-QLsRXuwNHuMeiwsQKIjokWm3r2hytIvypp4O4BBaIi5OSJ2HdaKYE7/360fx240f">
+                  <span class="skin-art knife-art doppler-art"></span>
+                  <small>Stiletto Knife</small>
+                  <strong>Doppler</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="Knife" data-skin="Talon Fade" data-classname="weapon_knife_widowmaker" data-paint-kit="38" data-image="https://community.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1M5vahf6lsK_WBMWaR_uh3tORWQyC0nQlpsmXcnNaoeHuTZwUiWMZzRrVZsxm9x9ThNrzj4QCPjdhNmHj73S9KujErvbhX2ACGeQ/360fx240f">
+                  <span class="skin-art knife-art fade-art"></span>
+                  <small>Talon Knife</small>
+                  <strong>Fade</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="Knife" data-skin="Skeleton Slaughter" data-classname="weapon_knife_skeleton" data-paint-kit="59" data-image="https://community.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1I5PeibbBiLs-SA1iKxOxksd5lRi67gVMh62_RzdygJHORZlAlDpZwQOYM4Ri5k4HhNezg4wOLg49Nyy772y9J8G81tBUopZdW/360fx240f">
+                  <span class="skin-art knife-art"></span>
+                  <small>Skeleton Knife</small>
+                  <strong>Slaughter</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="Gloves" data-skin="Pandora's Box" data-classname="" data-paint-kit="10037" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sporty_gloves-10037.png">
+                  <span class="skin-art gloves-art"></span>
+                  <small>Sport Gloves</small>
+                  <strong>Pandora's Box</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="Gloves" data-skin="Vice" data-classname="" data-paint-kit="10048" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sporty_gloves-10048.png">
+                  <span class="skin-art gloves-art vice-art"></span>
+                  <small>Sport Gloves</small>
+                  <strong>Vice</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="Gloves" data-skin="Superconductor" data-classname="" data-paint-kit="10018" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sporty_gloves-10018.png">
+                  <span class="skin-art gloves-art"></span>
+                  <small>Sport Gloves</small>
+                  <strong>Superconductor</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="Gloves" data-skin="Hedge Maze" data-classname="" data-paint-kit="10038" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sporty_gloves-10038.png">
+                  <span class="skin-art gloves-art"></span>
+                  <small>Sport Gloves</small>
+                  <strong>Hedge Maze</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="Gloves" data-skin="Slingshot" data-classname="" data-paint-kit="10073" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sporty_gloves-10073.png">
+                  <span class="skin-art gloves-art"></span>
+                  <small>Sport Gloves</small>
+                  <strong>Slingshot</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="AK-47" data-skin="Fire Serpent" data-classname="weapon_ak47" data-paint-kit="180" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_ak47-180.png">
+                  <span class="skin-art ak-art"></span>
+                  <small>AK-47</small>
+                  <strong>Fire Serpent</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="AK-47" data-skin="Neon Rider" data-classname="weapon_ak47" data-paint-kit="707" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_ak47-707.png">
+                  <span class="skin-art ak-art neon-art"></span>
+                  <small>AK-47</small>
+                  <strong>Neon Rider</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="AK-47" data-skin="Vulcan" data-classname="weapon_ak47" data-paint-kit="302" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_ak47-302.png">
+                  <span class="skin-art ak-art vulcan-art"></span>
+                  <small>AK-47</small>
+                  <strong>Vulcan</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="AK-47" data-skin="The Empress" data-classname="weapon_ak47" data-paint-kit="675" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_ak47-675.png">
+                  <span class="skin-art ak-art"></span>
+                  <small>AK-47</small>
+                  <strong>The Empress</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="AK-47" data-skin="Bloodsport" data-classname="weapon_ak47" data-paint-kit="639" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_ak47-639.png">
+                  <span class="skin-art ak-art"></span>
+                  <small>AK-47</small>
+                  <strong>Bloodsport</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="AK-47" data-skin="Redline" data-classname="weapon_ak47" data-paint-kit="282" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_ak47-282.png">
+                  <span class="skin-art ak-art"></span>
+                  <small>AK-47</small>
+                  <strong>Redline</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="AK-47" data-skin="Wild Lotus" data-classname="weapon_ak47" data-paint-kit="724" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_ak47-724.png">
+                  <span class="skin-art ak-art"></span>
+                  <small>AK-47</small>
+                  <strong>Wild Lotus</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="AK-47" data-skin="Case Hardened" data-classname="weapon_ak47" data-paint-kit="44" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_ak47-44.png">
+                  <span class="skin-art ak-art"></span>
+                  <small>AK-47</small>
+                  <strong>Case Hardened</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="M4A1-S" data-skin="Printstream" data-classname="weapon_m4a1_silencer" data-paint-kit="984" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_m4a1_silencer-984.png">
+                  <span class="skin-art m4-art printstream-art"></span>
+                  <small>M4A1-S</small>
+                  <strong>Printstream</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="M4A1-S" data-skin="Fade" data-classname="weapon_m4a1_silencer" data-paint-kit="1177" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_m4a1_silencer-1177.png">
+                  <span class="skin-art m4-art fade-art"></span>
+                  <small>M4A1-S</small>
+                  <strong>Fade</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="M4A1-S" data-skin="Hot Rod" data-classname="weapon_m4a1_silencer" data-paint-kit="445" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_m4a1_silencer-445.png">
+                  <span class="skin-art m4-art"></span>
+                  <small>M4A1-S</small>
+                  <strong>Hot Rod</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="M4A1-S" data-skin="Hyper Beast" data-classname="weapon_m4a1_silencer" data-paint-kit="430" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_m4a1_silencer-430.png">
+                  <span class="skin-art m4-art"></span>
+                  <small>M4A1-S</small>
+                  <strong>Hyper Beast</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="M4A4" data-skin="Howl" data-classname="weapon_m4a1" data-paint-kit="309" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_m4a1-309.png">
+                  <span class="skin-art howl-art"></span>
+                  <small>M4A4</small>
+                  <strong>Howl</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="M4A4" data-skin="Asiimov" data-classname="weapon_m4a1" data-paint-kit="255" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_m4a1-255.png">
+                  <span class="skin-art m4-art asiimov-art"></span>
+                  <small>M4A4</small>
+                  <strong>Asiimov</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="M4A4" data-skin="Temukau" data-classname="weapon_m4a1" data-paint-kit="1228" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_m4a1-1228.png">
+                  <span class="skin-art m4-art"></span>
+                  <small>M4A4</small>
+                  <strong>Temukau</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="M4A4" data-skin="Neo-Noir" data-classname="weapon_m4a1" data-paint-kit="695" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_m4a1-695.png">
+                  <span class="skin-art m4-art"></span>
+                  <small>M4A4</small>
+                  <strong>Neo-Noir</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="AWP" data-skin="Dragon Lore" data-classname="weapon_awp" data-paint-kit="344" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_awp-344.png">
+                  <span class="skin-art awp-art"></span>
+                  <small>AWP</small>
+                  <strong>Dragon Lore</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="AWP" data-skin="Asiimov" data-classname="weapon_awp" data-paint-kit="279" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_awp-279.png">
+                  <span class="skin-art awp-art asiimov-art"></span>
+                  <small>AWP</small>
+                  <strong>Asiimov</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="AWP" data-skin="Hyper Beast" data-classname="weapon_awp" data-paint-kit="475" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_awp-475.png">
+                  <span class="skin-art awp-art"></span>
+                  <small>AWP</small>
+                  <strong>Hyper Beast</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="AWP" data-skin="Desert Hydra" data-classname="weapon_awp" data-paint-kit="819" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_awp-819.png">
+                  <span class="skin-art awp-art"></span>
+                  <small>AWP</small>
+                  <strong>Desert Hydra</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="AWP" data-skin="Medusa" data-classname="weapon_awp" data-paint-kit="446" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_awp-446.png">
+                  <span class="skin-art awp-art"></span>
+                  <small>AWP</small>
+                  <strong>Medusa</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="AWP" data-skin="Containment Breach" data-classname="weapon_awp" data-paint-kit="887" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_awp-887.png">
+                  <span class="skin-art awp-art"></span>
+                  <small>AWP</small>
+                  <strong>Containment Breach</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="SSG 08" data-skin="Blood in the Water" data-classname="weapon_ssg08" data-paint-kit="222" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_ssg08-222.png">
+                  <span class="skin-art ssg-art"></span>
+                  <small>SSG 08</small>
+                  <strong>Blood in the Water</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="Desert Eagle" data-skin="Printstream" data-classname="weapon_deagle" data-paint-kit="962" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_deagle-962.png">
+                  <span class="skin-art deagle-art printstream-art"></span>
+                  <small>Desert Eagle</small>
+                  <strong>Printstream</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="Desert Eagle" data-skin="Blaze" data-classname="weapon_deagle" data-paint-kit="37" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_deagle-37.png">
+                  <span class="skin-art deagle-art blaze-art"></span>
+                  <small>Desert Eagle</small>
+                  <strong>Blaze</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="Desert Eagle" data-skin="Code Red" data-classname="weapon_deagle" data-paint-kit="711" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_deagle-711.png">
+                  <span class="skin-art deagle-art"></span>
+                  <small>Desert Eagle</small>
+                  <strong>Code Red</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="Desert Eagle" data-skin="Golden Koi" data-classname="weapon_deagle" data-paint-kit="185" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_deagle-185.png">
+                  <span class="skin-art deagle-art"></span>
+                  <small>Desert Eagle</small>
+                  <strong>Golden Koi</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="USP-S" data-skin="Kill Confirmed" data-classname="weapon_usp_silencer" data-paint-kit="504" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_usp_silencer-504.png">
+                  <span class="skin-art usp-art"></span>
+                  <small>USP-S</small>
+                  <strong>Kill Confirmed</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="Glock-18" data-skin="Bullet Queen" data-classname="weapon_glock" data-paint-kit="957" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_glock-957.png">
+                  <span class="skin-art glock-art"></span>
+                  <small>Glock-18</small>
+                  <strong>Bullet Queen</strong>
+                </button>
+                <button class="skin-card" type="button" data-weapon="FAMAS" data-skin="Commemoration" data-classname="weapon_famas" data-paint-kit="919" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_famas-919.png">
+                  <span class="skin-art m4-art"></span>
+                  <small>FAMAS</small>
+                  <strong>Commemoration</strong>
+                </button>
+                <button class="skin-card" type="button" data-category="agents" data-weapon="Agent" data-skin="Cmdr. Mae" data-classname="characters/models/ctm_fbi/ctm_fbi_variantf.vmdl" data-paint-kit="0" data-image="https://steamcommunity-a.akamaihd.net/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIa-2lmxU-LR0dnuNm6E8Vl45Iv181z1fh7lk6nz6iNP0OSveq1sLuSWQDGVlbx34-Q8HC3nk012tWzTzY79JHiQOgYpW8B3EeYN40HtxtzlNuz8p1uJLMIs6sE/512fx384f">
+                  <span class="skin-art agent-art"></span>
+                  <small>CT Agent</small>
+                  <strong>Cmdr. Mae</strong>
+                </button>
+                <button class="skin-card" type="button" data-category="agents" data-weapon="Agent" data-skin="Sir Bloody Miami Darryl" data-classname="characters/models/tm_professional/tm_professional_varf5.vmdl" data-paint-kit="0" data-image="https://steamcommunity-a.akamaihd.net/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIa-2lmxU-LR0dnuNm6E8Vl45Iv181z1fgn8oYby8iRe_OGnZ6psLM-FD3WXj7536LVoFivmkEghsWXQmd37IniRPwUoCMFwEeAItxCwkdXvNr624wXAy9USEc8H9qQ/512fx384f">
+                  <span class="skin-art agent-art"></span>
+                  <small>T Agent</small>
+                  <strong>Sir Bloody Miami Darryl</strong>
+                </button>
+                <button class="skin-card" type="button" data-category="agents" data-weapon="Agent" data-skin="The Elite Mr. Muhlik" data-classname="characters/models/tm_leet/tm_leet_variantg.vmdl" data-paint-kit="0" data-image="https://steamcommunity-a.akamaihd.net/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIa-2lmxU-LR0dnuNm6E8Vl45Iv181z1fgn8oZrl-DZk-fO8YaVjNPbdDTORmbsl5LQ-F3DlwE1y6jnWytqucnmfawMmWJEkFuQJskKwmoexM_SiuVLDZa0BGw/512fx384f">
+                  <span class="skin-art agent-art"></span>
+                  <small>T Agent</small>
+                  <strong>The Elite Mr. Muhlik</strong>
+                </button>
+                <button class="skin-card" type="button" data-category="agents" data-weapon="Agent" data-skin="Special Agent Ava" data-classname="characters/models/ctm_fbi/ctm_fbi_variantb.vmdl" data-paint-kit="0" data-image="https://steamcommunity-a.akamaihd.net/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIa-2lmxU-LR0dnuNm6E8Vl45Iv181z1fh7lk6nm_ytk-fO8YaVjNPLdXz6TkLdw5LY4Hnmwl0wktj7dn4r9I3OWPFApC5F1QeAO5xi4lIDiM_SiuVKk3V4ZcQ/512fx384f">
+                  <span class="skin-art agent-art"></span>
+                  <small>CT Agent</small>
+                  <strong>Special Agent Ava</strong>
+                </button>
+                <button class="skin-card" type="button" data-category="music" data-weapon="Music Kit" data-skin="EZ4ENCE" data-classname="music_ez4ence" data-paint-kit="39" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/music_kit-39.png">
+                  <span class="skin-art music-art"></span>
+                  <small>Music Kit</small>
+                  <strong>EZ4ENCE</strong>
+                </button>
+                <button class="skin-card" type="button" data-category="music" data-weapon="Music Kit" data-skin="The Verkkars" data-classname="music_verkkars" data-paint-kit="61" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/music_kit-61.png">
+                  <span class="skin-art music-art"></span>
+                  <small>Music Kit</small>
+                  <strong>The Verkkars</strong>
+                </button>
+                <button class="skin-card" type="button" data-category="music" data-weapon="Music Kit" data-skin="High Noon" data-classname="music_high_noon" data-paint-kit="7" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/music_kit-7.png">
+                  <span class="skin-art music-art"></span>
+                  <small>Music Kit</small>
+                  <strong>High Noon</strong>
+                </button>
+                <button class="skin-card" type="button" data-category="music" data-weapon="Music Kit" data-skin="Nightmode" data-classname="music_nightmode" data-paint-kit="15" data-image="https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/music_kit-15.png">
+                  <span class="skin-art music-art"></span>
+                  <small>Music Kit</small>
+                  <strong>Nightmode</strong>
+                </button>
+              </div>
+
+              <div class="skin-apply-dock">
+                <div class="skin-preview" id="skin-preview">
+                  <b id="skin-preview-weapon">Loadout</b>
+                  <span id="skin-preview-name">0 selected</span>
+                </div>
+                <div class="skin-controls">
+                  <label>
+                    Weapon
+                    <select id="skin-weapon-select">
+                      <option>Knife</option>
+                      <option>Gloves</option>
+                      <option>AK-47</option>
+                      <option>M4A1-S</option>
+                      <option>M4A4</option>
+                      <option>AWP</option>
+                      <option>SSG 08</option>
+                      <option>Desert Eagle</option>
+                      <option>USP-S</option>
+                      <option>Glock-18</option>
+                      <option>FAMAS</option>
+                      <option>Agent</option>
+                      <option>Music Kit</option>
+                    </select>
+                  </label>
+                  <label>
+                    Skin
+                    <select id="skin-name-select">
+                      <option data-weapon="Knife" data-classname="weapon_knife_butterfly" data-paint-kit="413">Marble Fade</option>
+                      <option data-weapon="Knife" data-classname="weapon_knife_karambit" data-paint-kit="38">Fade</option>
+                      <option data-weapon="Knife" data-classname="weapon_knife_m9_bayonet" data-paint-kit="417">Doppler</option>
+                      <option data-weapon="Knife" data-classname="weapon_knife_tactical" data-paint-kit="409">Tiger Tooth</option>
+                      <option data-weapon="Knife" data-classname="weapon_knife_push" data-paint-kit="12">Crimson Web</option>
+                      <option data-weapon="Knife" data-classname="weapon_bayonet" data-paint-kit="558">Lore</option>
+                      <option data-weapon="Knife" data-classname="weapon_knife_flip" data-paint-kit="59">Slaughter</option>
+                      <option data-weapon="Knife" data-classname="weapon_knife_gut" data-paint-kit="413">Gut Marble Fade</option>
+                      <option data-weapon="Knife" data-classname="weapon_knife_falchion" data-paint-kit="59">Falchion Slaughter</option>
+                      <option data-weapon="Knife" data-classname="weapon_knife_survival_bowie" data-paint-kit="558">Bowie Lore</option>
+                      <option data-weapon="Knife" data-classname="weapon_knife_cord" data-paint-kit="38">Paracord Fade</option>
+                      <option data-weapon="Knife" data-classname="weapon_knife_canis" data-paint-kit="44">Survival Case Hardened</option>
+                      <option data-weapon="Knife" data-classname="weapon_knife_ursus" data-paint-kit="409">Ursus Tiger Tooth</option>
+                      <option data-weapon="Knife" data-classname="weapon_knife_stiletto" data-paint-kit="417">Stiletto Doppler</option>
+                      <option data-weapon="Knife" data-classname="weapon_knife_widowmaker" data-paint-kit="38">Talon Fade</option>
+                      <option data-weapon="Knife" data-classname="weapon_knife_skeleton" data-paint-kit="59">Skeleton Slaughter</option>
+                      <option data-weapon="Gloves" data-classname="" data-paint-kit="10037">Pandora's Box</option>
+                      <option data-weapon="Gloves" data-classname="" data-paint-kit="10048">Vice</option>
+                      <option data-weapon="Gloves" data-classname="" data-paint-kit="10018">Superconductor</option>
+                      <option data-weapon="Gloves" data-classname="" data-paint-kit="10038">Hedge Maze</option>
+                      <option data-weapon="Gloves" data-classname="" data-paint-kit="10073">Slingshot</option>
+                      <option data-weapon="AK-47" data-classname="weapon_ak47" data-paint-kit="180">Fire Serpent</option>
+                      <option data-weapon="AK-47" data-classname="weapon_ak47" data-paint-kit="707">Neon Rider</option>
+                      <option data-weapon="AK-47" data-classname="weapon_ak47" data-paint-kit="302">Vulcan</option>
+                      <option data-weapon="AK-47" data-classname="weapon_ak47" data-paint-kit="675">The Empress</option>
+                      <option data-weapon="AK-47" data-classname="weapon_ak47" data-paint-kit="639">Bloodsport</option>
+                      <option data-weapon="AK-47" data-classname="weapon_ak47" data-paint-kit="282">Redline</option>
+                      <option data-weapon="AK-47" data-classname="weapon_ak47" data-paint-kit="724">Wild Lotus</option>
+                      <option data-weapon="AK-47" data-classname="weapon_ak47" data-paint-kit="44">Case Hardened</option>
+                      <option data-weapon="M4A1-S" data-classname="weapon_m4a1_silencer" data-paint-kit="984">Printstream</option>
+                      <option data-weapon="M4A1-S" data-classname="weapon_m4a1_silencer" data-paint-kit="1177">Fade</option>
+                      <option data-weapon="M4A1-S" data-classname="weapon_m4a1_silencer" data-paint-kit="445">Hot Rod</option>
+                      <option data-weapon="M4A1-S" data-classname="weapon_m4a1_silencer" data-paint-kit="430">Hyper Beast</option>
+                      <option data-weapon="M4A4" data-classname="weapon_m4a1" data-paint-kit="309">Howl</option>
+                      <option data-weapon="M4A4" data-classname="weapon_m4a1" data-paint-kit="255">Asiimov</option>
+                      <option data-weapon="M4A4" data-classname="weapon_m4a1" data-paint-kit="1228">Temukau</option>
+                      <option data-weapon="M4A4" data-classname="weapon_m4a1" data-paint-kit="695">Neo-Noir</option>
+                      <option data-weapon="AWP" data-classname="weapon_awp" data-paint-kit="344">Dragon Lore</option>
+                      <option data-weapon="AWP" data-classname="weapon_awp" data-paint-kit="279">Asiimov</option>
+                      <option data-weapon="AWP" data-classname="weapon_awp" data-paint-kit="475">Hyper Beast</option>
+                      <option data-weapon="AWP" data-classname="weapon_awp" data-paint-kit="819">Desert Hydra</option>
+                      <option data-weapon="AWP" data-classname="weapon_awp" data-paint-kit="446">Medusa</option>
+                      <option data-weapon="AWP" data-classname="weapon_awp" data-paint-kit="887">Containment Breach</option>
+                      <option data-weapon="SSG 08" data-classname="weapon_ssg08" data-paint-kit="222">Blood in the Water</option>
+                      <option data-weapon="Desert Eagle" data-classname="weapon_deagle" data-paint-kit="962">Printstream</option>
+                      <option data-weapon="Desert Eagle" data-classname="weapon_deagle" data-paint-kit="37">Blaze</option>
+                      <option data-weapon="Desert Eagle" data-classname="weapon_deagle" data-paint-kit="711">Code Red</option>
+                      <option data-weapon="Desert Eagle" data-classname="weapon_deagle" data-paint-kit="185">Golden Koi</option>
+                      <option data-weapon="USP-S" data-classname="weapon_usp_silencer" data-paint-kit="504">Kill Confirmed</option>
+                      <option data-weapon="Glock-18" data-classname="weapon_glock" data-paint-kit="957">Bullet Queen</option>
+                      <option data-weapon="FAMAS" data-classname="weapon_famas" data-paint-kit="919">Commemoration</option>
+                      <option data-weapon="Agent" data-classname="characters/models/ctm_fbi/ctm_fbi_variantf.vmdl" data-paint-kit="0">Cmdr. Mae</option>
+                      <option data-weapon="Agent" data-classname="characters/models/tm_professional/tm_professional_varf5.vmdl" data-paint-kit="0">Sir Bloody Miami Darryl</option>
+                      <option data-weapon="Agent" data-classname="characters/models/tm_leet/tm_leet_variantg.vmdl" data-paint-kit="0">The Elite Mr. Muhlik</option>
+                      <option data-weapon="Agent" data-classname="characters/models/ctm_fbi/ctm_fbi_variantb.vmdl" data-paint-kit="0">Special Agent Ava</option>
+                      <option data-weapon="Music Kit" data-classname="music_ez4ence" data-paint-kit="39">EZ4ENCE</option>
+                      <option data-weapon="Music Kit" data-classname="music_verkkars" data-paint-kit="61">The Verkkars</option>
+                      <option data-weapon="Music Kit" data-classname="music_high_noon" data-paint-kit="7">High Noon</option>
+                      <option data-weapon="Music Kit" data-classname="music_nightmode" data-paint-kit="15">Nightmode</option>
+                    </select>
+                  </label>
+                  <button class="apply-skin-button" id="add-skin-button" type="button">Add to loadout</button>
+                  <button class="apply-skin-button save-loadout-button" id="apply-skin-button" type="button">Save full loadout</button>
+                </div>
+                <div class="selected-loadout" id="selected-loadout" aria-live="polite"></div>
+                <small id="skin-status">Saved skins are shown in lobby players.</small>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="info-panels">
+          <article class="info-panel reveal" id="matches">
+            <p data-ka="Personal matches" data-en="Personal matches">Personal matches</p><h2 data-ka="Create a 5x5 room for friends." data-en="Create a 5x5 room for friends.">Create a 5x5 room for friends.</h2><span data-ka="10 cafe PCs are ready for one lobby." data-en="10 cafe PCs are ready for one lobby.">10 cafe PCs are ready for one lobby.</span></article>
+          <article class="info-panel reveal" id="skin-note">
+            <p data-ka="Skinchanger" data-en="Skinchanger">Skinchanger</p><h2 data-ka="Access only on the 20 GEL plan." data-en="Access only on the 20 GEL plan.">Access only on the 20 GEL plan.</h2><span data-ka="Free users can create servers and play. Skinchanger unlocks on Premium." data-en="Free users can create servers and play. Skinchanger unlocks on Premium.">Free users can create servers and play. Skinchanger unlocks on Premium.</span></article>
+          <article class="info-panel price-panel reveal" id="pricing-panel">
+            <p data-ka="Premium" data-en="Premium">Premium</p><h2>20 GEL</h2>
+            <span data-ka="1 week free. Then 20 GEL monthly: servers + Skinchanger." data-en="1 week free. Then 20 GEL monthly: servers + Skinchanger.">1 week free. Then 20 GEL monthly: servers + Skinchanger.</span>
+            <button class="trial-button" id="start-trial-button" type="button">Start 7-day trial</button></article>
+          <article class="info-panel reveal" id="cafe">
+            <p data-ka="Arena X Cafe" data-en="Arena X Cafe">Arena X Cafe</p><h2 data-ka="10 PCs, LAN servers." data-en="10 PCs, LAN servers.">10 PCs, LAN servers.</h2><span data-ka="Fast lobby, Steam login, and server creation." data-en="Fast lobby, Steam login, and server creation.">Fast lobby, Steam login, and server creation.</span></article>
+          <article class="info-panel reveal" id="admin">
+            <p>Admin</p><h2>Operations snapshot</h2><div class="admin-overview" id="admin-overview"><span><b>loading</b><small>admin API</small></span></div></article>
+        </section>
+
+        <footer class="site-footer reveal" id="site-footer">
+          <div class="site-footer-brand">
+            <a class="side-logo" href="#top" aria-label="XARENA home">
+              <strong>X</strong><span>ARENA</span>
+            </a>
+            <p data-ka="პრემიუმ CS2 პლატფორმა სწრაფი სერვერებისთვის, private ლობებისთვის და მეგობრებთან თამაშისთვის." data-en="Premium CS2 platform for fast servers, private lobbies, and playing with friends.">Premium CS2 platform for fast servers, private lobbies, and playing with friends.</p>
+          </div>
+          <div class="site-footer-links">
+            <div>
+              <strong>Platform</strong>
+              <a href="#top">Play</a>
+              <a href="#modes">Servers</a>
+              <a href="#live-lobbies">Lobbies</a>
+              <a href="#premium-section">Premium</a>
+            </div>
+            <div>
+              <strong>Community</strong>
+              <a href="#blog">Blog</a>
+              <a href="https://discord.com" target="_blank" rel="noreferrer">Discord</a>
+              <a href="#faq">FAQ</a>
+            </div>
+            <div>
+              <strong>Legal</strong>
+              <a href="#legal">Terms</a>
+              <a href="#legal">Privacy</a>
+            </div>
+          </div>
+          <aside class="discord-cta">
+            <strong>Join our Discord</strong>
+            <p data-ka="იპოვე მოთამაშეები, მიიღე მხარდაჭერა და დაპინგე შენი ლობები." data-en="Find players, get support, and boost your lobbies.">Find players, get support, and boost your lobbies.</p>
+            <a class="hero-secondary-button" href="https://discord.com" target="_blank" rel="noreferrer">Join Discord</a>
+          </aside>
+        </footer>
+      </main>
+    </div>
+
+    <script src="script.js?v=20260420-3"></script>
+  </body>
+</html>
+
+
+
+
+
+
